@@ -1,1 +1,1 @@
-print("f2.py of master branch")
+print(" update f2.py to release branch")
